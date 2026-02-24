@@ -1,0 +1,2 @@
+// Bootstrap 5 JS Bundle - Télécharger depuis https://getbootstrap.com/docs/5.3/getting-started/download/
+// et remplacer ce fichier par bootstrap.bundle.min.js
